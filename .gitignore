@@ -1,0 +1,16 @@
+#Ambiente virtual
+venv/
+.venv/
+
+#Variavéis de ambiente
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# VS CODE
+.vscode/
+
+# Logs
+*.log
